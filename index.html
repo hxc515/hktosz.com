@@ -1,0 +1,1536 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="粤港澳商務車,艾爾法包車,威爾法包車,香港澳門包車,深圳珠海包車,高端商務車,大灣區包車服務">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="粤港澳商務車">
+    <meta name="copyright" content="© 2025 粤港澳商務車">
+    <meta name="revisit-after" content="7 days">
+    <link rel="canonical" href="https://hktosz.com">
+    <meta property="og:title" content="粤港澳高端商務車包車服務 - 專業艾爾法威爾法車隊 | 香港澳門深圳珠海">
+    <meta property="og:description" content="專業粤港澳7座艾爾法/威爾法包車車隊，提供香港、澳門、深圳、珠海等大灣區城市間的高端商務接送服務，24小時預約熱線，專業司機，舒適安全，隨時預約">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hktosz.com">
+    <meta property="og:image" content="img/alphard.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="粤港澳高端商務車包車服務 - 專業艾爾法威爾法車隊 | 香港澳門深圳珠海">
+    <meta name="twitter:description" content="專業粤港澳7座艾爾法/威爾法包車車隊，提供香港、澳門、深圳、珠海等大灣區城市間的高端商務接送服務，24小時預約熱線，專業司機，舒適安全，隨時預約">
+    <meta name="twitter:image" content="img/alphard.jpg">
+    <title>粤港澳高端商務車包車服務 - 專業艾爾法威爾法車隊 | 香港澳門深圳珠海</title>
+    <meta name="description" content="專業粤港澳7座艾爾法/威爾法包車車隊，提供香港、澳門、深圳、珠海等大灣區城市間的高端商務接送服務，24小時預約熱線，專業司機，舒適安全，隨時預約">
+    <!-- Tailwind CSS -->
+    <script charset="UTF-8" id="LA_COLLECT" src="//sdk.51.la/js-sdk-pro.min.js"></script>
+<script>LA.init({id:"3PH238DntDNel74Y",ck:"3PH238DntDNel74Y",autoTrack:true,hashMode:true,screenRecord:true})</script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- GSAP 动画库 -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- 自定义样式 -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap');
+        
+        :root {
+            --primary-color: #0A2463;
+            --secondary-color: #E6AF2E;
+            --accent-color: #E63946;
+            --dark-gray: #333333;
+            --medium-gray: #666666;
+            --light-gray: #F5F5F5;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Noto Sans SC', sans-serif;
+            color: var(--dark-gray);
+            overflow-x: hidden;
+        }
+        
+        .text-primary {
+            color: var(--primary-color);
+        }
+        
+        .text-secondary {
+            color: var(--secondary-color);
+        }
+        
+        .bg-primary {
+            background-color: var(--primary-color);
+        }
+        
+        .bg-secondary {
+            background-color: var(--secondary-color);
+        }
+        
+        .bg-accent {
+            background-color: var(--accent-color);
+        }
+        
+        .nav-link {
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--secondary-color);
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: white;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            background-color: #0d2d7a;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        .btn-secondary {
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+            transition: all 0.3s ease;
+        }
+        
+        .btn-secondary:hover {
+            background-color: #d4a126;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        .btn-accent {
+            background-color: var(--accent-color);
+            color: white;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-accent:hover {
+            background-color: #d6303e;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        .card {
+            transition: all 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        .car-card {
+            overflow: hidden;
+        }
+        
+        .car-card img {
+            transition: transform 0.5s ease;
+        }
+        
+        .car-card:hover img {
+            transform: scale(1.05);
+        }
+        
+        .service-icon {
+            transition: all 0.3s ease;
+        }
+        
+        .service-card:hover .service-icon {
+            transform: scale(1.1);
+            color: var(--secondary-color);
+        }
+        
+        .hero-section {
+            background: linear-gradient(rgba(10, 36, 99, 0.8), rgba(10, 36, 99, 0.9)), url('img/hero-bg.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        
+        .about-section {
+            background-color: var(--light-gray);
+        }
+        
+        .process-step {
+            position: relative;
+        }
+        
+        .process-step::before {
+            content: '';
+            position: absolute;
+            top: 50px;
+            left: 25px;
+            height: calc(100% - 50px);
+            width: 2px;
+            background-color: var(--secondary-color);
+        }
+        
+        .process-step:last-child::before {
+            display: none;
+        }
+        
+        .testimonial-card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+        
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .contact-info-item {
+            transition: all 0.3s ease;
+        }
+        
+        .contact-info-item:hover {
+            transform: translateX(5px);
+        }
+        
+        .contact-info-item i {
+            transition: all 0.3s ease;
+        }
+        
+        .contact-info-item:hover i {
+            color: var(--secondary-color);
+            transform: scale(1.1);
+        }
+        
+        .social-icon {
+            transition: all 0.3s ease;
+        }
+        
+        .social-icon:hover {
+            transform: translateY(-3px);
+            color: var(--secondary-color);
+        }
+        
+        .whatsapp-button {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+        
+        .whatsapp-button:hover {
+            transform: scale(1.1);
+        }
+        
+        .wechat-button {
+            position: fixed;
+            bottom: 100px;
+            right: 30px;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+        
+        .wechat-button:hover {
+            transform: scale(1.1);
+        }
+        
+        /* 响应式调整 */
+        @media (max-width: 768px) {
+            .process-step::before {
+                left: 20px;
+            }
+            
+            .mobile-menu {
+                background-color: rgba(10, 36, 99, 0.95);
+            }
+        }
+        
+        /* 动画类 */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        
+        .fade-in.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* 滚动动画 */
+        .scroll-reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        
+        /* 3D车辆展示容器 */
+        #car-3d-container {
+            width: 100%;
+            height: 400px;
+            background-color: rgba(10, 36, 99, 0.05);
+            border-radius: 10px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        /* 加载动画 */
+        .loader {
+            border: 5px solid #f3f3f3;
+            border-top: 5px solid var(--primary-color);
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            margin-top: -25px;
+            margin-left: -25px;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        /* 价格表样式 */
+        .price-table {
+            border-collapse: separate;
+            border-spacing: 0;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .price-table th {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 15px;
+            text-align: left;
+        }
+        
+        .price-table td {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .price-table tr:last-child td {
+            border-bottom: none;
+        }
+        
+        .price-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        
+        .price-table tr:hover {
+            background-color: #f1f1f1;
+        }
+        
+        /* 表单样式 */
+        .form-input {
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            padding: 12px 15px;
+            width: 100%;
+            transition: all 0.3s ease;
+        }
+        
+        .form-input:focus {
+            border-color: var(--secondary-color);
+            box-shadow: 0 0 0 3px rgba(230, 175, 46, 0.2);
+            outline: none;
+        }
+        
+        .form-label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+            color: var(--dark-gray);
+        }
+        
+        /* 自定义选择框 */
+        .custom-select {
+            position: relative;
+            width: 100%;
+        }
+        
+        .custom-select select {
+            appearance: none;
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            background-image: url('data:image/svg+xml;charset=US-ASCII,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="%23333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>');
+            background-repeat: no-repeat;
+            background-position: right 15px center;
+            background-size: 20px;
+            padding-right: 50px;
+        }
+        
+        /* 时间选择器样式 */
+        .time-picker {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        
+        .time-slot {
+            padding: 8px 15px;
+            border: 1px solid #ddd;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .time-slot:hover {
+            border-color: var(--secondary-color);
+            background-color: rgba(230, 175, 46, 0.1);
+        }
+        
+        .time-slot.selected {
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+            border-color: var(--secondary-color);
+        }
+        
+        /* 日期选择器样式 */
+        .date-picker {
+            position: relative;
+        }
+        
+        .date-picker input {
+            padding-left: 45px;
+        }
+        
+        .date-picker i {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--medium-gray);
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md fixed w-full z-50 transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <a href="#" class="flex items-center">
+                        <span class="text-primary text-2xl font-bold">粤港澳<span class="text-secondary">商務車</span></span>
+                    </a>
+                </div>
+                
+                <!-- 桌面端导航菜单 -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link text-dark-gray hover:text-secondary font-medium">首頁</a>
+                    <a href="#services" class="nav-link text-dark-gray hover:text-secondary font-medium">服務項目</a>
+                    <a href="#fleet" class="nav-link text-dark-gray hover:text-secondary font-medium">車隊展示</a>
+                    <a href="#process" class="nav-link text-dark-gray hover:text-secondary font-medium">服務流程</a>
+                    <a href="#about" class="nav-link text-dark-gray hover:text-secondary font-medium">關於我們</a>
+                    <a href="#contact" class="nav-link text-dark-gray hover:text-secondary font-medium">聯繫我們</a>
+                    <a href="#contact" class="btn-secondary px-6 py-2 rounded-full font-medium">立即預訂</a>
+                </div>
+                
+                <!-- 移动端菜单按钮 -->
+                <div class="md:hidden">
+                    <button id="menu-toggle" class="text-dark-gray focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 移动端导航菜单 -->
+        <div id="mobile-menu" class="mobile-menu hidden md:hidden absolute w-full">
+            <div class="container mx-auto px-4 py-3">
+                <div class="flex flex-col space-y-4">
+                    <a href="#home" class="text-white hover:text-secondary py-2 border-b border-gray-700">首頁</a>
+                    <a href="#services" class="text-white hover:text-secondary py-2 border-b border-gray-700">服務項目</a>
+                    <a href="#fleet" class="text-white hover:text-secondary py-2 border-b border-gray-700">車隊展示</a>
+                    <a href="#process" class="text-white hover:text-secondary py-2 border-b border-gray-700">服務流程</a>
+                    <a href="#about" class="text-white hover:text-secondary py-2 border-b border-gray-700">關於我們</a>
+                    <a href="#contact" class="text-white hover:text-secondary py-2 border-b border-gray-700">聯繫我們</a>
+                    <a href="#contact" class="bg-secondary text-primary px-6 py-2 rounded-full font-medium text-center mt-2">立即預訂</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero 区域 -->
+    <section id="home" class="hero-section min-h-screen flex items-center pt-16">
+        <div class="container mx-auto px-4 py-16">
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div class="text-white fade-in">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+                        專業粤港澳<br>
+                        <span class="text-secondary">高端商務車</span>包車服務
+                    </h1>
+                    <p class="text-lg md:text-xl mb-8 opacity-90">
+                        提供香港、澳門、深圳、珠海等大灣區城市間的專業商務接送服務，
+                        7座艾爾法/威爾法豪華車隊，專業司機，舒適安全，隨時預約。
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#contact" class="btn-secondary px-8 py-3 rounded-full font-medium text-lg">
+                            立即預訂 <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                        <a href="#contact" class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-full font-medium text-lg hover:bg-white hover:text-primary transition-all duration-300">
+                            聯繫我們
+                        </a>
+                    </div>
+                    <div class="mt-12 flex items-center space-x-6">
+                        <div class="flex -space-x-2">
+                            <img src="img/customer1.jpg" alt="商務車包車服務客戶頭像" class="w-10 h-10 rounded-full border-2 border-white">
+                            <img src="img/customer2.jpg" alt="粤港澳商務車客戶頭像" class="w-10 h-10 rounded-full border-2 border-white">
+                            <img src="img/customer3.jpg" alt="高端商務車服務客戶頭像" class="w-10 h-10 rounded-full border-2 border-white">
+                        </div>
+                        <div>
+                            <div class="flex items-center">
+                                <i class="fas fa-star text-yellow-400"></i>
+                                <i class="fas fa-star text-yellow-400"></i>
+                                <i class="fas fa-star text-yellow-400"></i>
+                                <i class="fas fa-star text-yellow-400"></i>
+                                <i class="fas fa-star text-yellow-400"></i>
+                                <span class="ml-2 text-white font-medium">5.0 (200+ 評價)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hidden md:block fade-in" style="animation-delay: 0.3s;">
+                    <img src="img/alphard.jpg" alt="丰田埃尔法" class="rounded-lg shadow-2xl transform -rotate-3 hover:rotate-0 transition-all duration-500">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 服务项目 -->
+    <section id="services" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">我們的服務項目</h2>
+                <p class="text-lg text-medium-gray max-w-3xl mx-auto">
+                    提供粤港澳大灣區內全方位的高端商務車接送服務，滿足您的各種出行需求
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 服務項目1 -->
+                <div class="service-card bg-white p-8 rounded-xl shadow-lg scroll-reveal">
+                    <div class="service-icon text-4xl text-primary mb-6">
+                        <i class="fas fa-plane-arrival"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">機場接送</h3>
+                    <p class="text-medium-gray mb-6">
+                        提供香港、澳門、深圳、廣州等機場的專業接送服務，
+                        提前監控航班動態，確保準時接送，無需擔心航班延誤。
+                    </p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>24小時服務，全天候待命</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>航班延誤免費等待</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>專業司機協助搬運行李</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="text-secondary font-medium hover:text-primary transition-colors duration-300 flex items-center">
+                        了解更多 <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                
+                <!-- 服務項目2 -->
+                <div class="service-card bg-white p-8 rounded-xl shadow-lg scroll-reveal" style="transition-delay: 0.2s;">
+                    <div class="service-icon text-4xl text-primary mb-6">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">商務接待</h3>
+                    <p class="text-medium-gray mb-6">
+                        為企業提供高端商務接待用車服務，專業司機著裝規範，
+                        熟悉商務禮儀，為您的商務活動增添專業形象。
+                    </p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>專業商務司機團隊</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>車內免費WiFi和充電</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>可定制商務路線規劃</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="text-secondary font-medium hover:text-primary transition-colors duration-300 flex items-center">
+                        了解更多 <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                
+                <!-- 服務項目3 -->
+                <div class="service-card bg-white p-8 rounded-xl shadow-lg scroll-reveal" style="transition-delay: 0.4s;">
+                    <div class="service-icon text-4xl text-primary mb-6">
+                        <i class="fas fa-car-side"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">跨境包車</h3>
+                    <p class="text-medium-gray mb-6">
+                        提供香港、澳門與大灣區城市間的跨境包車服務，
+                        熟悉跨境手續，一站式直達，無需換乘，便捷高效。
+                    </p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>兩地牌車輛，無需換乘</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>熟悉跨境通關流程</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>靈活安排行程時間</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="text-secondary font-medium hover:text-primary transition-colors duration-300 flex items-center">
+                        了解更多 <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                
+                <!-- 服務項目4 -->
+                <div class="service-card bg-white p-8 rounded-xl shadow-lg scroll-reveal" style="transition-delay: 0.6s;">
+                    <div class="service-icon text-4xl text-primary mb-6">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">團體用車</h3>
+                    <p class="text-medium-gray mb-6">
+                        為旅遊團體、企業團建、會議等提供多輛車同時服務，
+                        統一調度，確保團隊行動一致，行程順利。
+                    </p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>多輛車同時調度</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>專業團隊行程規劃</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>團體優惠價格</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="text-secondary font-medium hover:text-primary transition-colors duration-300 flex items-center">
+                        了解更多 <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                
+                <!-- 服務項目5 -->
+                <div class="service-card bg-white p-8 rounded-xl shadow-lg scroll-reveal" style="transition-delay: 0.8s;">
+                    <div class="service-icon text-4xl text-primary mb-6">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">旅遊包車</h3>
+                    <p class="text-medium-gray mb-6">
+                        提供粤港澳大灣區旅遊景點包車服務，司機熟悉各景點路線，
+                        可根據您的需求定制旅遊路線，讓您的旅途更加舒適自由。
+                    </p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>景點專業講解</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>靈活調整行程安排</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>舒適安全的乘車體驗</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="text-secondary font-medium hover:text-primary transition-colors duration-300 flex items-center">
+                        了解更多 <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                
+                <!-- 服務項目6 -->
+                <div class="service-card bg-white p-8 rounded-xl shadow-lg scroll-reveal" style="transition-delay: 1s;">
+                    <div class="service-icon text-4xl text-primary mb-6">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">長期包車</h3>
+                    <p class="text-medium-gray mb-6">
+                        為企業和個人提供長期包車服務，可按日、周、月或年租用，
+                        價格優惠，服務穩定，是企業商務用車的理想選擇。
+                    </p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>靈活的租期選擇</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>長期合作優惠價格</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            <span>定期車輛維護保養</span>
+                        </li>
+                    </ul>
+                    <a href="#booking" class="text-secondary font-medium hover:text-primary transition-colors duration-300 flex items-center">
+                        了解更多 <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 車隊展示 -->
+    <section id="fleet" class="py-20 bg-light-gray">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">豪華車隊展示</h2>
+                <p class="text-lg text-medium-gray max-w-3xl mx-auto">
+                    我們擁有全新的豐田艾爾法和威爾法豪華商務車隊，為您提供舒適、安全、高端的出行體驗
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 車輛1 -->
+                <div class="car-card bg-white rounded-xl overflow-hidden shadow-lg scroll-reveal">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="img/alphard.jpg" alt="豐田艾爾法豪華商務車" class="w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-secondary text-primary px-3 py-1 rounded-full font-medium">
+                            新款
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">豐田艾爾法 豪華版</h3>
+                        <div class="flex items-center mb-4">
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="ml-2 text-medium-gray">5.0 (120+ 評價)</span>
+                        </div>
+                        <div class="flex flex-wrap gap-3 mb-6">
+                            <span class="bg-gray-100 text-dark-gray px-3 py-1 rounded-full text-sm">7座</span>
+                            <span class="bg-gray-100 text-dark-gray px-3 py-1 rounded-full text-sm">自動門</span>
+                            <span class="bg-gray-100 text-dark-gray px-3 py-1 rounded-full text-sm">真皮座椅</span>
+                            <span class="bg-gray-100 text-dark-gray px-3 py-1 rounded-full text-sm">WiFi</span>
+                            <span class="bg-gray-100 text-dark-gray px-3 py-1 rounded-full text-sm">USB充電</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold text-primary">¥1000 <span class="text-sm font-normal text-medium-gray">/ 起/天</span></span>
+                            <a href="#booking" class="btn-primary px-4 py-2 rounded-full text-sm">
+                                立即預訂
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 車輛2 -->
+                <div class="car-card bg-white rounded-xl overflow-hidden shadow-lg scroll-reveal" style="transition-delay: 0.2s;">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="img/vellfire.jpg" alt="豐田威爾法尊貴版商務車" class="w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-secondary text-primary px-3 py-1 rounded-full font-medium">
+                            新款
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">豐田威爾法 尊貴版</h3>
+                        <div class="flex items-center mb-4">
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="ml-2 text-medium-gray">5.0 (98+ 評價)</span>
+                        </div>
+                        <div class="flex flex-wrap gap-3 mb-6">
+                            <span class="bg-gray-100 text-dark-gray px-3 py-1 rounded-full text-sm">7座</span>
+                            <span class="bg-gray-100 text-dark-gray px-3 py-1 rounded-full text-sm">自動門</span>
+                            <span class="bg-gray-100 text-dark-gray px-3 py-1 rounded-full text-sm">真皮座椅</span>
+                            <span class="bg-gray-100 text-dark-gray px-3 py-1 rounded-full text-sm">WiFi</span>
+                            <span class="bg-gray-100 text-dark-gray px-3 py-1 rounded-full text-sm">USB充電</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold text-primary">¥1000 <span class="text-sm font-normal text-medium-gray">/ 起/天</span></span>
+                            <a href="#booking" class="btn-primary px-4 py-2 rounded-full text-sm">
+                                立即預訂
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 車輛3 -->
+                <div class="car-card bg-white rounded-xl overflow-hidden shadow-lg scroll-reveal" style="transition-delay: 0.4s;">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="img/vellfire-black.jpg" alt="豐田威爾法黑鑽版商務車" class="w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-accent text-white px-3 py-1 rounded-full font-medium">
+                            熱門
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">豐田威爾法 黑鑽版</h3>
+                        <div class="flex items-center mb-4">
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="ml-2 text-medium-gray">4.8 (85+ 評價)</span>
+                        </div>
+                        <div class="flex flex-wrap gap-3 mb-6">
+                            <span class="bg-gray-100 text-dark-gray px-3 py-1 rounded-full text-sm">7座</span>
+                            <span class="bg-gray-100 text-dark-gray px-3 py-1 rounded-full text-sm">自動門</span>
+                            <span class="bg-gray-100 text-dark-gray px-3 py-1 rounded-full text-sm">真皮座椅</span>
+                            <span class="bg-gray-100 text-dark-gray px-3 py-1 rounded-full text-sm">WiFi</span>
+                            <span class="bg-gray-100 text-dark-gray px-3 py-1 rounded-full text-sm">USB充電</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold text-primary">¥1000 <span class="text-sm font-normal text-medium-gray">/ 起/天</span></span>
+                            <a href="#booking" class="btn-primary px-4 py-2 rounded-full text-sm">
+                                立即預訂
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+
+        </div>
+    </section>
+
+    <!-- 服務流程 -->
+    <section id="process" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">簡單的預訂流程</h2>
+                <p class="text-lg text-medium-gray max-w-3xl mx-auto">
+                    只需簡單幾步，即可完成預訂，我們將為您提供專業、高效的服務
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- 步驟1 -->
+                <div class="process-step text-center scroll-reveal">
+                    <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6">
+                        1
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">線上預訂</h3>
+                    <p class="text-medium-gray">
+                        通過我們的微信或Whatsapp進行預訂，提供您的出行時間、地點和人數等資訊
+                    </p>
+                </div>
+                
+                <!-- 步驟2 -->
+                <div class="process-step text-center scroll-reveal" style="transition-delay: 0.2s;">
+                    <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6">
+                        2
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">確認訂單</h3>
+                    <p class="text-medium-gray">
+                        我們的客服人員將在15分鐘內與您確認訂單詳情，並提供報價
+                    </p>
+                </div>
+                
+                <!-- 步驟3 -->
+                <div class="process-step text-center scroll-reveal" style="transition-delay: 0.4s;">
+                    <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6">
+                        3
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">服務準備</h3>
+                    <p class="text-medium-gray">
+                        我們將根據您的需求安排合適的車輛和司機，並提前做好準備
+                    </p>
+                </div>
+                
+                <!-- 步驟4 -->
+                <div class="process-step text-center scroll-reveal" style="transition-delay: 0.6s;">
+                    <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6">
+                        4
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">專業服務</h3>
+                    <p class="text-medium-gray">
+                        司機將準時到達指定地點，為您提供專業、安全、舒適的出行服務
+                    </p>
+                </div>
+            </div>
+            
+            <!-- 服務保障 -->
+            <div class="mt-20">
+                <div class="text-center mb-10">
+                    <h3 class="text-2xl md:text-3xl font-bold mb-4">我們的服務保障</h3>
+                    <p class="text-lg text-medium-gray max-w-3xl mx-auto">
+                        為您提供全方位的服務保障，讓您的出行更加安心、放心、舒心
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- 保障1 -->
+                    <div class="bg-light-gray p-8 rounded-xl text-center scroll-reveal">
+                        <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center text-2xl mx-auto mb-6">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h4 class="text-xl font-bold mb-4">安全保障</h4>
+                        <p class="text-medium-gray">
+                            所有車輛定期進行安全檢查和維護，司機均持有專業駕駛證和多年駕駛經驗，確保您的出行安全
+                        </p>
+                    </div>
+                    
+                    <!-- 保障2 -->
+                    <div class="bg-light-gray p-8 rounded-xl text-center scroll-reveal" style="transition-delay: 0.2s;">
+                        <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center text-2xl mx-auto mb-6">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h4 class="text-xl font-bold mb-4">準時保障</h4>
+                        <p class="text-medium-gray">
+                            我們承諾準時到達指定地點，對於機場接送服務，我們會實時監控航班動態，確保不會因為航班延誤而讓您等待
+                        </p>
+                    </div>
+                    
+                    <!-- 保障3 -->
+                    <div class="bg-light-gray p-8 rounded-xl text-center scroll-reveal" style="transition-delay: 0.4s;">
+                        <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center text-2xl mx-auto mb-6">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h4 class="text-xl font-bold mb-4">服務保障</h4>
+                        <p class="text-medium-gray">
+                            我們提供24小時客戶服務，隨時解答您的疑問和需求，確保您的出行體驗順暢無憂
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 關於我們 -->
+    <section id="about" class="py-20 bg-light-gray">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="scroll-reveal">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">關於我們</h2>
+                    <p class="text-lg text-medium-gray mb-6">
+                        我們是一家專業的粤港澳大灣區高端商務車包車服務提供商，擁有多年的行業經驗和專業的服務團隊。
+                    </p>
+                    <p class="text-lg text-medium-gray mb-6">
+                        我們的車隊全部由全新的豐田艾爾法和威爾法豪華商務車組成，所有車輛均配備兩地牌照，可在香港、澳門和大灣區城市間自由通行。
+                    </p>
+                    <p class="text-lg text-medium-gray mb-6">
+                        我們的司機團隊均經過嚴格篩選和專業培訓，熟悉粤港澳三地的交通法規和路線，能夠為您提供安全、舒適、專業的出行服務。
+                    </p>
+                    <div class="mt-8">
+                        <h3 class="text-xl font-bold mb-4">我們的優勢</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-3 text-xl"></i>
+                                <span>全新豪華車隊，定期維護保養</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-3 text-xl"></i>
+                                <span>專業司機團隊，經驗豐富，服務周到</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-3 text-xl"></i>
+                                <span>靈活的預訂方式，支持微信或Whatsapp預訂</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-3 text-xl"></i>
+                                <span>透明的價格體系，無隱藏費用</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-3 text-xl"></i>
+                                <span>24小時客戶服務，隨時為您解答疑問</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="scroll-reveal" style="transition-delay: 0.3s;">
+                    <div class="relative">
+                        <img src="img/hero-bg.jpg" alt="粤港澳商務車車隊展示" class="rounded-xl shadow-xl w-full">
+                        <div class="absolute -bottom-10 -left-10 w-64 h-64 bg-white p-4 rounded-xl shadow-lg">
+                            <img src="img/customer1.jpg" alt="豪華商務車車內環境" class="rounded-lg w-full h-full object-cover">
+                        </div>
+                        <div class="absolute -top-10 -right-10 w-48 h-48 bg-white p-4 rounded-xl shadow-lg">
+                            <img src="img/driver.jpg" alt="專業商務車司機" class="rounded-lg w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 服務區域 -->
+            <div class="mt-20 scroll-reveal">
+                <div class="text-center mb-10">
+                    <h3 class="text-2xl md:text-3xl font-bold mb-4">我們的服務區域</h3>
+                    <p class="text-lg text-medium-gray max-w-3xl mx-auto">
+                        覆蓋粤港澳大灣區主要城市，為您提供便捷的跨境出行服務
+                    </p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg">
+                    <img src="img/map.jpg" alt="粤港澳大灣區服務區域地圖" class="w-full rounded-lg">
+                    
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-6">
+                        <div class="text-center p-4 bg-light-gray rounded-lg">
+                            <i class="fas fa-city text-primary text-2xl mb-2"></i>
+                            <h4 class="font-bold">香港</h4>
+                        </div>
+                        <div class="text-center p-4 bg-light-gray rounded-lg">
+                            <i class="fas fa-city text-primary text-2xl mb-2"></i>
+                            <h4 class="font-bold">澳門</h4>
+                        </div>
+                        <div class="text-center p-4 bg-light-gray rounded-lg">
+                            <i class="fas fa-city text-primary text-2xl mb-2"></i>
+                            <h4 class="font-bold">深圳</h4>
+                        </div>
+                        <div class="text-center p-4 bg-light-gray rounded-lg">
+                            <i class="fas fa-city text-primary text-2xl mb-2"></i>
+                            <h4 class="font-bold">珠海</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 客戶評價 -->
+            <div class="mt-20">
+                <div class="text-center mb-10">
+                    <h3 class="text-2xl md:text-3xl font-bold mb-4">客戶評價</h3>
+                    <p class="text-lg text-medium-gray max-w-3xl mx-auto">
+                        聽聽我們的客戶怎麼說，他們的滿意是我們最大的動力
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- 評價1 -->
+                    <div class="testimonial-card p-6 scroll-reveal">
+                        <div class="flex text-yellow-400 mb-4">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="text-medium-gray mb-6">
+                            "服務非常專業，司機提前到達機場等候，幫我們搬運行李，車內環境整潔舒適，全程服務周到，下次還會選擇這家公司。"
+                        </p>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center font-bold text-xl">
+                                L
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="font-bold">李先生</h4>
+                                <p class="text-sm text-medium-gray">商務出行</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 評價2 -->
+                    <div class="testimonial-card p-6 scroll-reveal" style="transition-delay: 0.2s;">
+                        <div class="flex text-yellow-400 mb-4">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="text-medium-gray mb-6">
+                            "帶家人去香港旅遊，選擇了這家公司的包車服務，司機很熟悉路線，推薦了很多不錯的景點，服務態度很好，非常滿意。"
+                        </p>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center font-bold text-xl">
+                                W
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="font-bold">王女士</h4>
+                                <p class="text-sm text-medium-gray">家庭旅遊</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 評價3 -->
+                    <div class="testimonial-card p-6 scroll-reveal" style="transition-delay: 0.4s;">
+                        <div class="flex text-yellow-400 mb-4">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="text-medium-gray mb-6">
+                            "公司經常需要接待客戶，一直使用這家公司的商務車服務，車輛新，司機專業，服務穩定，是值得信賴的合作夥伴。"
+                        </p>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center font-bold text-xl">
+                                Z
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="font-bold">張總</h4>
+                                <p class="text-sm text-medium-gray">企業客戶</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 價格表 -->
+    <section id="prices" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">服務價格</h2>
+                <p class="text-lg text-medium-gray max-w-3xl mx-auto">
+                    我們提供透明的價格體系，根據不同的服務類型和行程距離，為您提供合理的價格
+                </p>
+            </div>
+            
+            <div class="overflow-x-auto scroll-reveal">
+                <table class="price-table w-full">
+                    <thead>
+                        <tr>
+                            <th>服務類型</th>
+                            <th>車輛類型</th>
+                            <th>價格（人民幣）</th>
+                            <th>包含內容</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>香港機場 ↔ 深圳</td>
+                            <td>艾爾法/威爾法</td>
+                            <td>¥600 - ¥1,100</td>
+                            <td>單程接送，含路桥費、停車費</td>
+                        </tr>
+                        <tr>
+                            <td>香港機場 ↔ 廣州</td>
+                            <td>艾爾法/威爾法</td>
+                            <td>¥1,800 - ¥2,000</td>
+                            <td>單程接送，含路桥費、停車費</td>
+                        </tr>
+                        <tr>
+                            <td>澳門 ↔ 深圳</td>
+                            <td>艾爾法/威爾法</td>
+                            <td>¥1,800 - ¥2,000</td>
+                            <td>單程接送，含路桥費、停車費</td>
+                        </tr>
+                        <tr>
+                            <td>澳門 ↔ 廣州</td>
+                            <td>艾爾法/威爾法</td>
+                            <td>¥1,300 - ¥1,800</td>
+                            <td>單程接送，含路桥費、停車費</td>
+                        </tr>
+                        <tr>
+                            <td>市內半天包車（4小時）</td>
+                            <td>艾爾法/威爾法</td>
+                            <td>¥1000 - ¥1200</td>
+                            <td>含司機、油費、路桥費</td>
+                        </tr>
+                        <tr>
+                            <td>市內全天包車（8小時）</td>
+                            <td>艾爾法/威爾法</td>
+                            <td>¥2,000 - ¥2,300</td>
+                            <td>含司機、油費、路桥費</td>
+                        </tr>
+                        <tr>
+                            <td>跨城全天包車</td>
+                            <td>艾爾法/威爾法</td>
+                            <td>¥2,500 - ¥3,000</td>
+                            <td>含司機、油費、路桥費、停車費</td>
+                        </tr>
+                        <tr>
+                            <td>長期包車（月租）</td>
+                            <td>艾爾法/威爾法</td>
+                            <td>¥25,000 - ¥35,000</td>
+                            <td>含司機、油費、保養、保險</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="mt-8 bg-light-gray p-6 rounded-lg scroll-reveal">
+                <h3 class="font-bold mb-2">價格說明：</h3>
+                <ul class="list-disc pl-5 space-y-2 text-medium-gray">
+                    <li>以上價格僅供參考，實際價格可能因季節、節假日、行程路線等因素有所調整</li>
+                    <li>跨境服務包含兩地牌車輛，無需換乘</li>
+                    <li>所有價格均已包含司機服務費、油費、路桥費和停車費</li>
+                    <li>長期包車可享受更多優惠，詳情請諮詢客服</li>
+                    <li>如需發票，請在預訂時告知客服</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- 聯繫我們 -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">聯繫我們</h2>
+                <p class="text-lg text-medium-gray max-w-3xl mx-auto">
+                    如果您有任何疑問或需求，請隨時聯繫我們，我們將竭誠為您服務
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+
+            </div>
+            
+            <!-- 微信和WhatsApp聯繫 -->
+            <div class="mt-16 grid md:grid-cols-2 gap-8">
+                <!-- 微信聯繫 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg flex flex-col md:flex-row items-center scroll-reveal">
+                    <div class="w-32 h-32 bg-gray-200 rounded-lg flex items-center justify-center mb-4 md:mb-0 md:mr-6">
+                        <i class="fab fa-weixin text-6xl text-green-500"></i>
+                    </div>
+                    <div class="text-center md:text-left">
+                        <h4 class="text-xl font-bold mb-2">微信聯繫</h4>
+                        <p class="text-medium-gray mb-4">掃描下方二維碼或搜索微信號添加我們的客服微信</p>
+                        <div class="flex flex-col md:flex-row items-center justify-center md:justify-start">
+                            <span class="font-medium mb-2 md:mb-0 md:mr-4">微信號：Pubg_afu</span>
+                            <button class="bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600 transition-colors duration-300" onclick="copyWechat()">
+                                <i class="fas fa-copy mr-2"></i> 複製
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- WhatsApp聯繫 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg flex flex-col md:flex-row items-center scroll-reveal" style="transition-delay: 0.2s;">
+                    <div class="w-32 h-32 bg-gray-200 rounded-lg flex items-center justify-center mb-4 md:mb-0 md:mr-6">
+                        <i class="fab fa-whatsapp text-6xl text-green-500"></i>
+                    </div>
+                    <div class="text-center md:text-left">
+                        <h4 class="text-xl font-bold mb-2">WhatsApp聯繫</h4>
+                        <p class="text-medium-gray mb-4">點擊下方按鈕或搜索號碼添加我們的WhatsApp</p>
+                        <div class="flex flex-col md:flex-row items-center justify-center md:justify-start">
+                            <span class="font-medium mb-2 md:mb-0 md:mr-4">號碼：+86 13711021193</span>
+                            <a href="https://wa.me/+8613711021193" target="_blank" class="bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600 transition-colors duration-300">
+                                <i class="fab fa-whatsapp mr-2"></i> 聯繫我們
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁腳 -->
+    <footer class="bg-dark-gray text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- 公司資訊 -->
+                <div>
+                    <h4 class="text-xl font-bold mb-4">粤港澳商務車</h4>
+                    <p class="text-gray-400 mb-4">
+                        專業的粤港澳大灣區高端商務車包車服務提供商，為您提供舒適、安全、專業的出行體驗。
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-secondary transition-colors duration-300">
+                            <i class="fab fa-weixin text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-secondary transition-colors duration-300">
+                            <i class="fab fa-weibo text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-secondary transition-colors duration-300">
+                            <i class="fab fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-secondary transition-colors duration-300">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- 快速鏈接 -->
+                <div>
+                    <h4 class="text-xl font-bold mb-4">快速鏈接</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-secondary transition-colors duration-300">首頁</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-secondary transition-colors duration-300">服務項目</a></li>
+                        <li><a href="#fleet" class="text-gray-400 hover:text-secondary transition-colors duration-300">車隊展示</a></li>
+                        <li><a href="#process" class="text-gray-400 hover:text-secondary transition-colors duration-300">服務流程</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-secondary transition-colors duration-300">關於我們</a></li>
+                        <li><a href="#prices" class="text-gray-400 hover:text-secondary transition-colors duration-300">服務價格</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-secondary transition-colors duration-300">聯繫我們</a></li>
+                    </ul>
+                </div>
+                
+                <!-- 服務區域 -->
+                <div>
+                    <h4 class="text-xl font-bold mb-4">服務區域</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-secondary transition-colors duration-300">香港</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-secondary transition-colors duration-300">澳門</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-secondary transition-colors duration-300">深圳</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-secondary transition-colors duration-300">廣州</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-secondary transition-colors duration-300">珠海</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-secondary transition-colors duration-300">東莞</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-secondary transition-colors duration-300">佛山</a></li>
+                    </ul>
+                </div>
+                
+                <!-- 聯繫方式 -->
+                <div>
+                    <h4 class="text-xl font-bold mb-4">聯繫方式</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-phone-alt mt-1 mr-3 text-secondary"></i>
+                            <span class="text-gray-400">+86 13711021193</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-envelope mt-1 mr-3 text-secondary"></i>
+                            <span class="text-gray-400">3279044@qq.com</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-3 text-secondary"></i>
+                            <span class="text-gray-400">深圳市福田區深南大道70號608</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-clock mt-1 mr-3 text-secondary"></i>
+                            <span class="text-gray-400">24小時服務</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-10 pt-6 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 mb-4 md:mb-0">©2015 - 2026 粤港澳商務車. 保留所有權利.</p>
+                <div class="flex space-x-6">
+                    <a href="https://hktosz.com" class="text-gray-400 hover:text-secondary transition-colors duration-300">香港澳門包車</a>
+
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 固定的WhatsApp和微信按钮 -->
+    <div class="whatsapp-button">
+        <a href="https://wa.me/+8613711021193" target="_blank" class="w-14 h-14 bg-green-500 text-white rounded-full flex items-center justify-center text-2xl shadow-lg hover:bg-green-600 transition-all duration-300">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+    
+    <div class="wechat-button">
+        <a href="#" onclick="showWechatQR()" class="w-14 h-14 bg-green-600 text-white rounded-full flex items-center justify-center text-2xl shadow-lg hover:bg-green-700 transition-all duration-300">
+            <i class="fab fa-weixin"></i>
+        </a>
+    </div>
+
+    <!-- 结构化数据 -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://hktosz.com",
+      "@type": "LocalBusiness",
+      "name": "粤港澳商務車",
+      "image": "img/alphard.jpg",
+      "description": "專業粤港澳7座艾爾法/威爾法包車車隊，提供香港、澳門、深圳、珠海等大灣區城市間的高端商務接送服務",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "深圳市福田區深南大道70號608",
+        "addressLocality": "深圳",
+        "addressRegion": "廣東",
+        "postalCode": "518000",
+        "addressCountry": "CN"
+      },
+      "telephone": "+86 13711021193",
+      "email": "3279044@qq.com",
+      "openingHours": "Mo-Su 00:00-23:59",
+      "serviceArea": [
+        {
+          "@type": "Place",
+          "name": "香港"
+        },
+        {
+          "@type": "Place",
+          "name": "澳門"
+        },
+        {
+          "@type": "Place",
+          "name": "深圳"
+        },
+        {
+          "@type": "Place",
+          "name": "珠海"
+        },
+        {
+          "@type": "Place",
+          "name": "廣州"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "200"
+      }
+    }
+    </script>
+
+    <!-- JavaScript -->
+    <script>
+        // 导航栏滚动效果
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-white', 'shadow-md');
+                navbar.classList.remove('bg-transparent');
+            } else {
+                navbar.classList.remove('shadow-md');
+            }
+        });
+        
+        // 移动端菜单切换
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    // 关闭移动端菜单
+                    document.getElementById('mobile-menu').classList.add('hidden');
+                    
+                    // 滚动到目标位置
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // 页面加载动画
+        document.addEventListener('DOMContentLoaded', function() {
+            // 初始化GSAP ScrollTrigger
+            gsap.registerPlugin(ScrollTrigger);
+            
+            // Hero区域动画
+            gsap.to('.fade-in', {
+                opacity: 1,
+                y: 0,
+                duration: 1,
+                stagger: 0.3,
+                ease: 'power3.out'
+            });
+            
+            // 滚动动画
+            gsap.utils.toArray('.scroll-reveal').forEach(element => {
+                ScrollTrigger.create({
+                    trigger: element,
+                    start: 'top 80%',
+                    toggleClass: 'active',
+                    onEnter: () => {
+                        gsap.to(element, {
+                            opacity: 1,
+                            y: 0,
+                            duration: 0.8,
+                            ease: 'power3.out'
+                        });
+                    },
+                    once: true
+                });
+            });
+        });
+        
+
+
+        
+        // 复制微信号（兼容 HTTP 和 HTTPS）
+        function copyWechat() {
+            const wechatId = 'Pubg_afu';
+            copyToClipboard(wechatId, '微信号已复制到剪贴板：', '复制失败，请手动复制微信号：');
+        }
+        
+        // 显示微信二维码并复制微信号（兼容 HTTP 和 HTTPS）
+        function showWechatQR() {
+            const wechatId = 'Pubg_afu';
+            copyToClipboard(wechatId, '微信号已经复制，请添加：', '复制失败，请手动添加微信：');
+        }
+        
+        // 通用复制函数（兼容 HTTP 和 HTTPS）
+        function copyToClipboard(text, successMsg, errorMsg) {
+            // 尝试使用现代剪贴板 API（HTTPS）
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(text).then(function() {
+                    alert(successMsg + text);
+                }).catch(function(err) {
+                    console.error('复制失败:', err);
+                    fallbackCopyTextToClipboard(text, successMsg, errorMsg);
+                });
+            } else {
+                // 降级方案：使用传统方法（HTTP 兼容）
+                fallbackCopyTextToClipboard(text, successMsg, errorMsg);
+            }
+        }
+        
+        // 传统复制方法（兼容 HTTP）
+        function fallbackCopyTextToClipboard(text, successMsg, errorMsg) {
+            const textArea = document.createElement("textarea");
+            textArea.value = text;
+            
+            // 确保文本区域在屏幕外
+            textArea.style.position = "fixed";
+            textArea.style.left = "-999999px";
+            textArea.style.top = "-999999px";
+            document.body.appendChild(textArea);
+            
+            // 选择并复制文本
+            textArea.focus();
+            textArea.select();
+            
+            try {
+                const successful = document.execCommand('copy');
+                if (successful) {
+                    alert(successMsg + text);
+                } else {
+                    alert(errorMsg + text);
+                }
+            } catch (err) {
+                console.error('复制失败:', err);
+                alert(errorMsg + text);
+            }
+            
+            // 清理临时元素
+            document.body.removeChild(textArea);
+        }
+    </script>
+</body>
+</html>
